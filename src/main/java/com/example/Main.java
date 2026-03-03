@@ -8,8 +8,6 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.List;
 
-//`
-
 public class Main {
     public static void main(String[] args) {
         List<ScriptItem> scripts = Arrays.asList(
@@ -31,3 +29,10 @@ public class Main {
         }
     }
 }
+
+
+
+
+//cd ~/linux-management-tools/demo
+//mvn clean package
+//mvn exec:java -Dexec.mainClass="com.example.Main"
